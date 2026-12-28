@@ -3,17 +3,7 @@
   "items": [
     {
       "key": "boak-mylopotamos-works-2026-12-29",
-      "title": "ΒΟΑΚ: κυκλοφοριακές ρυθμίσεις στον Μυλοπόταμο από 29/12",
-      "summary": "Από 29/12/2026 έως 22/1/2027 αναφέρονται 24ωρες ρυθμίσεις λόγω έργων στον κόμβο Εξάντη (χλμ. 86,9–88,9) και Μπαλί–Παναγιά Χαρακιανή (χλμ. 90,9–92,9). Δεν διευκρινίζεται ο τύπος της ρύθμισης ή η ακριβής ώρα έναρξης και λήξης. Ακολουθήστε τη σήμανση και επιβεβαιώστε πριν τη διέλευση.",
-      "category": "traffic",
-      "sourceName": "HANIA.news",
-      "link": "https://hania.news/2026/12/21/voak-kykloforiakes-rythmiseis-se-dyo-simeia-apo-tis-29-dekemvriou-eos-tis-22-ianouariou/",
-      "publishedAt": "2026-12-21",
-      "effectiveFrom": null,
-      "effectiveTo": null,
-      "region": "Κρήτη — Ρέθυμνο",
-      "roadSegment": "ΒΟΑΚ: Εξάντης και Μπαλί–Παναγιά Χαρακιανή",
-      "importance": 2
+      "action": "remove"
     },
     {
       "key": "aade-quota-2026-2027-dec-jan",
