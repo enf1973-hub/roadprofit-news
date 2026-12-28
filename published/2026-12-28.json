@@ -1,0 +1,33 @@
+{
+  "schema": "rpu-curated/1",
+  "items": [
+    {
+      "key": "boak-mylopotamos-works-2026-12-29",
+      "title": "ΒΟΑΚ: κυκλοφοριακές ρυθμίσεις στον Μυλοπόταμο από 29/12",
+      "summary": "Από 29/12/2026 έως 22/1/2027 αναφέρονται 24ωρες ρυθμίσεις λόγω έργων στον κόμβο Εξάντη (χλμ. 86,9–88,9) και Μπαλί–Παναγιά Χαρακιανή (χλμ. 90,9–92,9). Δεν διευκρινίζεται ο τύπος της ρύθμισης ή η ακριβής ώρα έναρξης και λήξης. Ακολουθήστε τη σήμανση και επιβεβαιώστε πριν τη διέλευση.",
+      "category": "traffic",
+      "sourceName": "HANIA.news",
+      "link": "https://hania.news/2026/12/21/voak-kykloforiakes-rythmiseis-se-dyo-simeia-apo-tis-29-dekemvriou-eos-tis-22-ianouariou/",
+      "publishedAt": "2026-12-21",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "region": "Κρήτη — Ρέθυμνο",
+      "roadSegment": "ΒΟΑΚ: Εξάντης και Μπαλί–Παναγιά Χαρακιανή",
+      "importance": 2
+    },
+    {
+      "key": "aade-quota-2026-2027-dec-jan",
+      "title": "Τελωνεία: χρονοδιάγραμμα δασμολογικών ποσοστώσεων",
+      "summary": "Η εγκύκλιος Ε.2088/16.12.2026 προβλέπει ότι στις 28 και 31/12 δεν γίνονται κατανομές ποσοστώσεων. Οι τελευταίες του έτους είναι 29 και 30/12, ενώ οι πρώτες του 2027 είναι 4 και 8/1, ανάλογα με την ημερομηνία αποδοχής της διασάφησης. Αφορά εισαγωγές με αίτημα ποσόστωσης, όχι γενική αναστολή εκτελωνισμών.",
+      "category": "aade_customs",
+      "sourceName": "ΑΑΔΕ",
+      "link": "https://www.aade.gr/egkyklioi-kai-apofaseis/e-2088-16-12-2026",
+      "publishedAt": "2026-12-16",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "region": null,
+      "roadSegment": null,
+      "importance": 2
+    }
+  ]
+}
