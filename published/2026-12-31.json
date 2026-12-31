@@ -1,0 +1,19 @@
+{
+  "schema": "rpu-curated/1",
+  "items": [
+    {
+      "key": "aade-b1-extension-2026-12-30",
+      "title": "Ψηφιακή διακίνηση: η Β1΄ υποχρεωτική από 1/4/2027",
+      "summary": "Με την Α.1310/2026, η υποχρεωτική Β1΄ φάση μετατίθεται στην 1/4/2027. Μέχρι τότε η διαβίβαση δεδομένων φόρτωσης, μεταφόρτωσης, παραλαβής και ποσοτικού ελέγχου στο myDATA είναι προαιρετική. Δεν πρόκειται για γενική αναστολή της Α΄ φάσης.",
+      "category": "digital_movement",
+      "sourceName": "ΑΑΔΕ",
+      "link": "https://aade.gr/deltia-typoy-anakoinoseis/deltio-typoy-30122026-1",
+      "publishedAt": "2026-12-30",
+      "effectiveFrom": null,
+      "effectiveTo": null,
+      "region": null,
+      "roadSegment": null,
+      "importance": 3
+    }
+  ]
+}
